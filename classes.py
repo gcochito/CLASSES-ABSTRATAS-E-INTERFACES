@@ -10,7 +10,7 @@ class Animal(ABC):
         pass
 
     def descrever (self):
-        return f"Nome: {self.__nome} \n Idade: {self.__idade}"
+        return f"Nome: {self.__nome} \nIdade: {self.__idade}"
     
 
 class IVoador (Animal):
@@ -35,21 +35,21 @@ class Ave (Animal):
 
 class Leao (Mamifero):
     def emitir_som(self):
-        return super().emitir_som("Rugido")
+        return "Rugido"
     
 class Pinguim (Ave, INadador):
     def emitir_som(self):
-        return super().emitir_som()
+        return "Grasnido"
     
     def nadar(self):
-        return super().nadar()
+        return "Nadando..."
 
 class Aguia (Ave, IVoador):
     def emitir_som(self):
-        return super().emitir_som()
+        return "Canto"
     
     def voar(self):
-        return super().voar()
+        return "Voando..."
     
 
     
